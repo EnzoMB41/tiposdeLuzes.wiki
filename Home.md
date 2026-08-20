@@ -1,4 +1,4 @@
-# Configurações e Testes de Iluminação
+# Iluminação
 
 Nesta atividade, foram realizados testes com diferentes tipos de iluminação, utilizando duas configurações distintas para cada tipo. As alterações nos valores e propriedades das luzes tiveram como objetivo modificar significativamente a aparência e a atmosfera da cena.
 
