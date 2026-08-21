@@ -9,7 +9,7 @@ Nesta atividade, foram realizados testes com diferentes tipos de iluminação, u
 ### Configuração 1
 
 **Resultado:**
-Nesta configuração, foram mantidos os valores padrão da iluminação. A principal alteração realizada foi na posição e rotação da luz, direcionando-a para baixo. O objetivo foi criar uma iluminação semelhante à de um início de dia, proporcionando uma claridade suave e natural à cena.
+Nesta configuração, foram mantidos os valores perto do padrão da iluminação (intesity = 2) . A principal alteração realizada foi na posição e rotação da luz, direcionando-a para baixo. O objetivo foi criar uma iluminação semelhante à de um início de dia, proporcionando uma claridade suave e natural à cena.
 
 **Efeito visual:**
 A iluminação resultou em uma cena mais clara e natural, transmitindo a sensação de que o ambiente está sendo iluminado pela luz do início da manhã.
@@ -27,7 +27,7 @@ A iluminação resultou em uma cena mais clara e natural, transmitindo a sensaç
 ### Configuração 2
 
 **Resultado:**
-Nesta configuração, foram realizadas diversas alterações nos parâmetros da luz. A cor da iluminação foi modificada para um tom roxo, além de alterações na temperatura e na intensidade da luz.
+Nesta configuração, foram realizadas diversas alterações nos parâmetros da luz (intensity = 9). A cor da iluminação foi modificada para um tom roxo, além de alterações na temperatura e na intensidade da luz.
 
 O objetivo foi representar uma atmosfera semelhante ao final da tarde, utilizando uma coloração mais quente e avermelhada para criar uma aparência de pôr do sol.
 
@@ -49,7 +49,7 @@ A alteração da cor, temperatura e intensidade proporcionou uma atmosfera mais 
 ### Configuração 1
 
 **Resultado:**
-Nesta configuração, o objetivo foi representar uma cena noturna em que um carro passa por uma rua durante a noite. Para isso, foi mantida uma coloração branca na iluminação, enquanto a intensidade e o alcance (Range) foram aumentados.
+Nesta configuração, o objetivo foi representar uma cena noturna em que um carro passa por uma rua durante a noite. Para isso, foi mantida uma coloração branca na iluminação, enquanto a intensidade (intensity = 100) e o alcance (Range = 10) foram aumentados.
 
 **Efeito visual:**
 O aumento da intensidade e do alcance tornou a iluminação mais visível na cena, simulando a iluminação produzida pelos faróis de um veículo durante a noite.
@@ -67,7 +67,7 @@ O aumento da intensidade e do alcance tornou a iluminação mais visível na cen
 ### Configuração 2
 
 **Resultado:**
-Nesta configuração, a cor da iluminação foi alterada para rosa, buscando criar uma atmosfera mais futurista, inspirada em uma estética tecnológica dos anos 2000. Além disso, a intensidade e o alcance (Range) foram reduzidos.
+Nesta configuração, a cor da iluminação foi alterada para rosa, buscando criar uma atmosfera mais futurista, inspirada em uma estética tecnológica dos anos 2000 (neon). Além disso, a intensidade e o alcance (Range = 10) foram reduzidos.
 
 **Efeito visual:**
 A iluminação mais suave e com tonalidade rosa criou uma aparência mais exótica e futurista, proporcionando uma atmosfera diferente da configuração anterior.
@@ -87,7 +87,7 @@ A iluminação mais suave e com tonalidade rosa criou uma aparência mais exóti
 ### Configuração 1
 
 **Resultado:**
-Nesta configuração, a iluminação foi utilizada para simular o fogo de um barril. Para alcançar esse efeito, a cor da luz foi alterada para um tom alaranjado, enquanto o alcance (Range) foi aumentado em relação ao valor padrão. A intensidade também foi ajustada para proporcionar uma iluminação perceptível, mas sem deixar a cena excessivamente iluminada.
+Nesta configuração, a iluminação foi utilizada para simular o fogo de um barril. Para alcançar esse efeito, a cor da luz foi alterada para um tom alaranjado, enquanto o alcance (Range = 5) foi aumentado em relação ao valor padrão. A intensidade (intensity = 30) também foi ajustada para proporcionar uma iluminação perceptível, mas sem deixar a cena excessivamente iluminada.
 
 **Efeito visual:**
 A tonalidade alaranjada, combinada com o alcance e a intensidade ajustados, criou um efeito semelhante à iluminação produzida por uma chama, deixando a cena com uma aparência mais quente e natural.
@@ -105,7 +105,7 @@ A tonalidade alaranjada, combinada com o alcance e a intensidade ajustados, crio
 ### Configuração 2
 
 **Resultado:**
-Nesta configuração, a cor da iluminação foi alterada para azul, buscando representar uma proposta mais mística, semelhante a uma chama divina. Para destacar esse efeito, a intensidade e o alcance (Range) da luz também foram aumentados.
+Nesta configuração, a cor da iluminação foi alterada para azul, buscando representar uma proposta mais mística, semelhante a uma chama divina. Para destacar esse efeito, a intensidade (intensity = 70) e o alcance (Range = 70) da luz também foram aumentados.
 
 **Efeito visual:**
 A coloração azul e o aumento da intensidade e do alcance fizeram com que a iluminação se destacasse mais na cena, criando uma atmosfera mística e sobrenatural.
